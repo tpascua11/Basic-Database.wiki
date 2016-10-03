@@ -3,3 +3,34 @@
 # The Great Grape Group
 
     For the people who wants to organize grape production, gathering, and distribution.
+
+
+### Phase 1
+
+[1. Fact-Finding Techniques...](https://github.com/tpascua11/Basic-Database/wiki/1.-Fact-Finding-Techniques-and-Information-Gathering)
+
+[2. Conceptual Database Design]()
+
+### Phase 2
+
+[3. Conceptual Database and Logical Database ]()
+
+[4. Convert to relational database]()
+
+[5. Sample Queries to Your Database]()
+
+[6. Sample Queries to Your Database]()
+
+### Phase 3
+
+[7. Normalization of Relations]()
+
+[8. Oracle Queries Counterpart]()
+
+### Phase 4
+
+[9. Oracle Database Management System PL/SQL Component]()
+
+### Phase 5
+
+[10. The Way the work is done]()
