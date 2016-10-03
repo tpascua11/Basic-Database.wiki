@@ -16,7 +16,17 @@
 
 ### Phase 3
 
+[7. Normalization of Relations]()
 
+[8. Oracle Queries Counterpart]()
+
+### Phase 4
+
+[9. Oracle Database Management System PL/SQL Component]()
+
+### Phase 5
+
+[10. The Way the work is done]()
 
 
 
