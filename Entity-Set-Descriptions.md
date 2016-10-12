@@ -132,6 +132,7 @@ Type(simple) may vary is size and design.
 
 ### Keys and Index
 _**Candidates: **_Room, Type
+
 _**Primary Key:**_ Type ID
 
 _**Field to be Indexed**_: by Room, Type
