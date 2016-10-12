@@ -38,6 +38,20 @@ Supervisor (simple) - a  Supervisors can watch a group.
 
 `Field to be Indexed: `ID, Supervisor
 
+## Fields(Strong Entity)
+Purpose: To keep track of all the fields that are going to be harvested. Fields contains a type and field. It is usually updated when the field is first planted, when it can be harvested, and when it
+is fully harvested.
+### Attributes
+Name(simple) - is the name of the field
+
+Field ID(simple) - is a unique identifier
+
+`Candidates Keys:` Field ID
+
+`Primary Keys:` Field ID
+
+`Field to be Indexed: ` Field ID, Name
+
 
 
 
