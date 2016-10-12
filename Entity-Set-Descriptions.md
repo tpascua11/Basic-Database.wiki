@@ -52,6 +52,19 @@ Field ID(simple) - is a unique identifier
 
 `Field to be Indexed: ` Field ID, Name
 
+## Field Events(Strong Entity)
+Purpose: To Keep track of the vents that happen to a certain field. It contains a type and a description. This is updated when something major  happens to a field.
+### Attributes
+Field Events ID - is the unique identifier for this entity.
+
+Type(simple) - is the name of type of events such as natural disturbance or pesticide problems.
+
+Description(simple) - is the description of what happen to the field
+
+### Keys And Index
+Candidates Keys: Field Events ID
+Primary Keys: Type
+Field to be Indexed: Type, Field Events ID
 
 
 
