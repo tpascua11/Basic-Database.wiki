@@ -3,6 +3,8 @@
 [1. Fact-Finding Techniques...](https://github.com/tpascua11/Basic-Database/wiki/1.-Fact-Finding-Techniques-and-Information-Gathering)
 
 [2. Conceptual Database Design]()
+- - - [2.1 Entity Set Descriptions](https://github.com/tpascua11/Basic-Database/wiki/2.1-Entity-Set-Descriptions)
+
 
 ### Phase 2
 
