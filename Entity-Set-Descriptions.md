@@ -130,7 +130,7 @@ Room(simple) is where the  grapes are kept
 
 Type(simple) may vary is size and design.
 
-### 
+### Keys and Index
 _**Candidates: **_Room, Type
 _**Primary Key:**_ Type ID
 
