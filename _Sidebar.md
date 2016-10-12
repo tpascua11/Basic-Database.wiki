@@ -10,8 +10,9 @@
 
 
 ### Phase 2
+[Conceptual Database and Logical Database]()
+- - [E-R model and relational model](https://github.com/tpascua11/Basic-Database/wiki/E-R-model-and-relational-model)
 
-[3. Conceptual Database and Logical Database ]()
 
 [4. Convert to relational database]()
 
