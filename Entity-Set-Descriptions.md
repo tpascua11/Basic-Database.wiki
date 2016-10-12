@@ -72,6 +72,75 @@ _**Primary Keys:**_ Type
 _**Field to be Indexed:**_ Type, Field Events ID
 
 
+## Grape Type
+Purpose: To Keep a list of grape types available. (It will probably hold more information to provide more information about a certain grape). It will currently have description.
+
+### Attributes
+Grape ID - is the unique  identifier for this entity
+
+Grape Type (simple) - is the name of a unique grape type
+
+Description(simple) - is the description of the unique grape.
+
+### Keys and Index
+_**Candidates Keys:**_ Grape Type 
+**_Primary Keys:_** 
+_**Field to be Indexed:**_ Grape Type
+
+## Location (Weak Entity)
+Purpose: To show companies usable lands.
+This is usually updated once the company owns a new land.
+This keeps track of where the company can grow things or place new infrastructure
+
+Address(simple) has the address
+
+City(simple) city name
+
+State(simple) state name
+
+Size(simple) size of the land
+
+### Keys and Index
+_**Candidates Keys: **_Address, City, State, Size
+
+_**Primary Keys:**_
+
+_**Fields to be Indexed: **_Address, State, City
+
+## Boxes(Weak Entity)
+Purpose: This serves as the case holding for the Pickings.
+### Attributes:
+BoxType(simple) boxes may be a different type which holds a different amount of weight
+
+Boxes ID(Simple) Identity of the collected boxes
+
+### Keys and Index
+_**Candidates Keys:**_ 
+
+_**Primary Key:**_ Boxes ID
+
+_Fields to be Indexed:_ Boxes ID, BoxType
+
+_**Storage(Strong Entity)**_
+Purpose: This serves as storages for the boxes received
+This keeps hold of all the boxes
+
+### Attributes:
+Room(simple) is where the  grapes are kept
+
+Type(simple) may vary is size and design.
+
+### 
+_**Candidates: **_Room, Type
+_**Primary Key:**_ Type ID
+
+_**Field to be Indexed**_: by Room, Type
+
+
+
+
+
+
 
 
 
