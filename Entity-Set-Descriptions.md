@@ -13,14 +13,13 @@ Gender:(simple) - can be set as two values: male, and female.
 
 Status:(simple) - can be set as two values: retired, working.
 
-`Candidate Keys:` 
-Name, Social Security Number
+### Keys And Index
 
-`Primary Key:` 
-Social Security Number
+_**Candidate Keys:**_ Name, Social Security Number
 
-`Field to be Indexed:`
- Name, SSN
+_**Primary Key:**_ Social Security Number
+
+_**Field to be Indexed:**_ Name, SSN
 
 ## Harvest Group (Strong Entity)
 Purpose: Employees that are working must be part of the Harvest Crew. By using Harvest Crew we can generalize the employees as a single group who are working at a specific time and place. This is not usually updated.. This is usually updated annually or if there's a needed change.
@@ -32,11 +31,13 @@ Date Started(Simple, Derived) - This is the date when the harvest group is made.
 
 Supervisor (simple) - a  Supervisors can watch a group.
 
-`Candidate Keys: ` Group ID, Supervisor
+### Keys And Index
 
-`Primary Keys:`  Group ID
+_**Candidate Keys:**_ Group ID, Supervisor
 
-`Field to be Indexed: `ID, Supervisor
+_**Primary Keys:**_  Group ID
+
+_**Field to be Indexed:**_ ID, Supervisor
 
 ## Fields(Strong Entity)
 Purpose: To keep track of all the fields that are going to be harvested. Fields contains a type and field. It is usually updated when the field is first planted, when it can be harvested, and when it
@@ -46,11 +47,13 @@ Name(simple) - is the name of the field
 
 Field ID(simple) - is a unique identifier
 
-`Candidates Keys:` Field ID
+### Keys And Index
 
-`Primary Keys:` Field ID
+_**Candidates Keys:**_ Field ID
 
-`Field to be Indexed: ` Field ID, Name
+_**Primary Keys:**_ Field ID
+
+_**Field to be Indexed:**_ Field ID, Name
 
 ## Field Events(Strong Entity)
 Purpose: To Keep track of the vents that happen to a certain field. It contains a type and a description. This is updated when something major  happens to a field.
@@ -62,11 +65,11 @@ Type(simple) - is the name of type of events such as natural disturbance or pest
 Description(simple) - is the description of what happen to the field
 
 ### Keys And Index
-Candidates Keys: Field Events ID
+_**Candidates Keys:**_ Field Events ID
 
-Primary Keys: Type
+_**Primary Keys:**_ Type
 
-Field to be Indexed: Type, Field Events ID
+_**Field to be Indexed:**_ Type, Field Events ID
 
 
 
