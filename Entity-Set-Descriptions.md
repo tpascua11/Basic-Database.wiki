@@ -63,7 +63,9 @@ Description(simple) - is the description of what happen to the field
 
 ### Keys And Index
 Candidates Keys: Field Events ID
+
 Primary Keys: Type
+
 Field to be Indexed: Type, Field Events ID
 
 
