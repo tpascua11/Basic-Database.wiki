@@ -119,9 +119,9 @@ _**Candidates Keys:**_
 
 _**Primary Key:**_ Boxes ID
 
-_Fields to be Indexed:_ Boxes ID, BoxType
+**__Fields to be Indexed:__** Boxes ID, BoxType
 
-_**Storage(Strong Entity)**_
+## Storage(Strong Entity)
 Purpose: This serves as storages for the boxes received
 This keeps hold of all the boxes
 
