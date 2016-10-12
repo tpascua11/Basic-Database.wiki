@@ -5,7 +5,7 @@
 [2. Conceptual Database Design]()
 - - [2.1 Entity Set Descriptions](https://github.com/tpascua11/Basic-Database/wiki/2.1-Entity-Set-Descriptions)
 - - [2.2 Relation Set](https://github.com/tpascua11/Basic-Database/wiki/2.2-Relation-Set)
-- - [2.3 ER Diagram](https://github.com/tpascua11/Basic-Database/wiki/2.4-ER-Diagram)
+- - [2.4 ER Diagram](https://github.com/tpascua11/Basic-Database/wiki/2.4-ER-Diagram)
 
 
 ### Phase 2
