@@ -17,7 +17,7 @@
 
 [4. Convert to relational database]()
 - - [Relation Schema for Your Local Database]()
-- - [Sample Data of Relation]()
+- - [Sample Data of Relation](https://docs.google.com/document/d/1M463TEDeNae2dlYn_KuFKI-Ma53K26GSGhgAJM9jioo)
 
 [5. Sample Queries to Your Database]()
 - - [Design Of Queries, Relation, Tuple, Domain]()
