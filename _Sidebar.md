@@ -12,9 +12,7 @@
 ### Phase 2
 [3. Conceptual Database and Logical Database]()
 - - [E-R model and relational model](https://github.com/tpascua11/Basic-Database/wiki/E-R-model-and-relational-model)
-- - [Conceptual Database, Logical Database and Conversion From ER to Relational Database]()
-- - [Converting Entity Types to Relations]()
-- - [Converting Frelationship Types to Relations]()
+- - [Conceptual Database, Logical Database and Conversion From ER to Relational Database](https://github.com/tpascua11/Basic-Database/wiki/Conceptual-Database,-Logical-Database-and-Conversion-From-ER-to-Relational-Database)
 - - [Database Constraints](https://github.com/tpascua11/Basic-Database/wiki/Database-Constraints)
 
 [4. Convert to relational database]()
