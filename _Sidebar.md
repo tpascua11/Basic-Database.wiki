@@ -10,15 +10,20 @@
 
 
 ### Phase 2
-[Conceptual Database and Logical Database]()
+[3. Conceptual Database and Logical Database]()
 - - [E-R model and relational model](https://github.com/tpascua11/Basic-Database/wiki/E-R-model-and-relational-model)
-
+- - [Conceptual Database, Logical Database and Conversion From ER to Relational Database]()
+- - [Converting Entity Types to Relations]()
+- - [Converting Frelationship Types to Relations]()
+- - [Database Constraints]()
 
 [4. Convert to relational database]()
+- - [Relation Schema for Your Local Database]()
+- - [Sample Data of Relation]()
 
 [5. Sample Queries to Your Database]()
+- - [Design Of Queries, Relation, Tuple, Domain]()
 
-[6. Sample Queries to Your Database]()
 
 ### Phase 3
 
