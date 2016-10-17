@@ -12,13 +12,16 @@ Business Rule is type of constraint that follow business procedures. An example 
 The primary key constraint in a database makes certain that there exists an appropriate value in the primary key field.  Null values are not valid in these fields because the primary keys are used to identify the rows of a table.  Null values do not have unique data therefore they are unable to be placed in a primary key field.
 
 ## Unique Key Constraint
+
 A unique key constraint detects any duplicate values entered into the columns of a table.  A unique constraint enforces uniqueness specifically to all the rows of a column that is not the primary key.  There can be multiple unique key constraints whereas only one can be allowed for a primary key constraint.   
 
 ## Referential Constraint
+
 The referential integrity constraint deals with the integrity of the tables and relationships of that of the parent and child of those tables.  The restriction to the referential constraint is that for any foreign key there must be a corresponding primary key associated with that relation.
 
 ## Check Constraint
-	 Check Constraint makes is so that there must be a requirement made by each row.
+
+Check Constraint makes is so that there must be a requirement made by each row.
 
 
 
