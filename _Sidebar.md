@@ -15,7 +15,7 @@
 - - [Conceptual Database, Logical Database and Conversion From ER to Relational Database]()
 - - [Converting Entity Types to Relations]()
 - - [Converting Frelationship Types to Relations]()
-- - [Database Constraints]()
+- - [Database Constraints](https://github.com/tpascua11/Basic-Database/wiki/Database-Constraints)
 
 [4. Convert to relational database]()
 - - [Relation Schema for Your Local Database]()
