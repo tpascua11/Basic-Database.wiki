@@ -20,22 +20,22 @@
 - - [Sample Data of Relation](https://docs.google.com/document/d/1M463TEDeNae2dlYn_KuFKI-Ma53K26GSGhgAJM9jioo)
 
 [5. Sample Queries to Your Database]()
-- - [Design Of Queries, Relation, Tuple, Domain]()
+- - [Design Of Queries, Relation, Tuple, Domain](https://github.com/tpascua11/Basic-Database/wiki/Sample-Queries-to-Your-Database)
 
 
 ### Phase 3
 
 [7. Normalization of Relations](https://github.com/tpascua11/Basic-Database/wiki/Normalization)
 
-[8. Oracle Queries Counterpart](https://github.com/tpascua11/Basic-Database/wiki/_new)
+[8. Oracle Queries Counterpart](https://github.com/tpascua11/Basic-Database/wiki/Oracle-Queries-Counterpart)
 
 ### Phase 4
 
-[9. Oracle Database Management System PL/SQL Component]()
+[9. Oracle Database Management System PL/SQL Component](https://github.com/tpascua11/Basic-Database/wiki/_new)
 
 ### Phase 5
 
-[10. The Way the work is done]()
+[10. The Way the work is done](https://github.com/tpascua11/Basic-Database/wiki/The-Way-the-work-is-done)
 
 
 
