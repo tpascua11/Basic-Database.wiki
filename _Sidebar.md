@@ -25,9 +25,9 @@
 
 ### Phase 3
 
-[7. Normalization of Relations]()
+[7. Normalization of Relations](https://github.com/tpascua11/Basic-Database/wiki/Normalization)
 
-[8. Oracle Queries Counterpart]()
+[8. Oracle Queries Counterpart](https://github.com/tpascua11/Basic-Database/wiki/_new)
 
 ### Phase 4
 
